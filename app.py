@@ -118,6 +118,7 @@ bhk = st.number_input("BHK", min_value=1, value=2)
 locations = data_columns[4:]
 
 location = st.selectbox("Select Location", locations)
+
 # Prediction Button
 
 if st.button("Predict Price"):
@@ -174,9 +175,20 @@ if st.button("Predict Price"):
 st.markdown("""
 <hr>
 
-<div style='text-align:center'>
+<div style='text-align:center;color:white;'>
 
-Developed with ❤️ by Khushbu Kumari
+Developed with ❤️ by <b>Khushbu Kumari</b><br><br>
+
+🌐 <b>Live Demo App:</b><br>
+<a href="https://smart-bangalore-house-price-predictor-bgavmpdkaqblkpmo5xgbng.streamlit.app/" target="_blank">
+Click Here to Open Live App
+</a>
+<br>
+            
+💻 <b>Source Code:</b><br>
+<a href="https://github.com/khushbukumari-dev/smart-bangalore-house-price-predictor" target="_blank">
+View Project on GitHub
+</a>
 
 </div>
 """, unsafe_allow_html=True)

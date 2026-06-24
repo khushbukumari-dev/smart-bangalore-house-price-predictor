@@ -1,16 +1,23 @@
-# 🏠 Bangalore House Price Prediction
+# 🏠Smart Bangalore House Price Prediction
 
 An end-to-end Machine Learning project that predicts house prices in Bangalore based on various property features such as location, total square feet, number of bedrooms, bathrooms, and balconies.
 
 The project includes complete data preprocessing, exploratory data analysis, feature engineering, outlier detection, model building, and deployment using Streamlit.
-
----
 
 ## 📌 Project Overview
 
 Real estate prices in Bangalore vary significantly depending on multiple factors. This project aims to build a Machine Learning model capable of estimating house prices accurately by learning patterns from historical housing data.
 
 The final solution is deployed as an interactive web application using Streamlit.
+
+---
+🚀 Live Demo
+
+Application:
+https://smart-bangalore-house-price-predictor-bgavmpdkaqblkpmo5xgbng.streamlit.app/
+
+GitHub Repository:
+https://github.com/khushbukumari-dev/smart-bangalore-house-price-predictor
 
 ---
 
